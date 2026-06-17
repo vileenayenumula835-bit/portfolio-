@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vileena | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h2>Vileena</h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section id="home">
+    <h1>Hi, I'm Vileena 👋</h1>
+    <p>Aspiring Full Stack Developer from Kurnool</p>
+    <p>I build clean and responsive web apps</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="card">
+        <h3>Weather App</h3>
+        <p>Real-time weather app using OpenWeather API</p>
+        <p><b>Tech:</b> HTML, CSS, JavaScript</p>
+        <a href="https://vileenayenumula835-bit.github.io/weather-app/" target="_blank">Live Demo</a>
+      </div>
+      <div class="card">
+        <h3>Calculator</h3>
+        <p>Basic calculator with clean UI</p>
+        <p><b>Tech:</b> HTML, CSS, JavaScript</p>
+        <a href="https://vileenayenumula835-bit.github.io/calculator-/" target="_blank">Live Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm a B.Tech student passionate about web development. Currently learning Full Stack Development.</p>
+    <h3>Skills</h3>
+    <div class="skills">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: vileena33@gmail.com</p>
+    <p>GitHub: <a href="https://github.com/vileenayenumula835-bit" target="_blank">vileenayenumula835-bit</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Vileena. Built with ❤️ </p>
+  </footer>
+</body>
+</html>
